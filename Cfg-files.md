@@ -1,0 +1,9 @@
+There are several parameters in the .cfg file that can be tweaked. The definition of these parameters can be found in [parameters in the net section](https://github.com/AlexeyAB/darknet/wiki/CFG-Parameters-in-the-%5Bnet%5D-section) and [parameters in the different layers](https://github.com/AlexeyAB/darknet/wiki/CFG-Parameters-in-the-different-layers). Changing some of these values might improve the performance of your network but before tweaking them, read [the advice given by Alexey](https://github.com/AlexeyAB/darknet#how-to-improve-object-detection).
+
+### Input resolution
+Increasing the input resolution of the network will have an impact in the network performance since the network has more pixels per object (more information) but it also implies higher computational costs. This might be useful when there are several small objects to detect (remember an object is considered small when it is smaller than 16x16 after the image has been resized to 416x416).
+
+### Random and data augmentation parameters
+The random parameter (yolo layers) can improve the generalization ability of the network since it allows the neural network to train with different input sizes. The same happens with the different data augmentation parameters, they will increase the generalization ability of the network which means better performance. The selection of data augmentation techniques will depend on the problem at hand since some techniques will work for a problem but not for another. Not choosing the correct techniques to apply might even mean worse performances.
+
+You can also choose to do external data augmentation.
