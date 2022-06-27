@@ -1,0 +1,5 @@
+Navigating through darknet source files can be quite difficult since there are a lot of files and little documentation. Therefore, here is a little of guidance about some useful files:
+
+* [darknet.h](https://github.com/earthrover/earth_rover_darknet/blob/er_version/include/darknet.h) (include folder) -> it contains information about the functions that are part of the C++ API
+* [detector.c](https://github.com/earthrover/earth_rover_darknet/blob/er_version/src/detector.c) (src folder) -> it contains information about the functions run in the command line (e.g. ```./darknet detector test``` this test function can be found in this file)
+* [image.c](https://github.com/earthrover/earth_rover_darknet/blob/er_version/src/image.c) (src folder) -> it contains information about the function used to modify the images
